@@ -1,0 +1,10 @@
+p{
+    color: rgb(149, 147, 144);
+    display: flex;
+    justify-content: space-between;
+    place-items: center;
+    background: rgb(56, 56, 224);
+}
+*{
+    box-sizing: border-box;
+}
