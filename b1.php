@@ -45,7 +45,7 @@ $images = [
         .modal-content {
             background: white;
             width: 30%;
-            margin:100px auto;
+            margin: 100px auto;
             padding: 20px;
             text-align: center;
         }
@@ -55,7 +55,7 @@ $images = [
             border: 1px solid;
             border-radius: 3px;
             margin-top: 10px;
-            margin-left: 100px;
+            margin-left: 60%;
         }
     </style>
 
@@ -84,8 +84,9 @@ $images = [
             </div>
 
             <img id="bigImage" width="80%">
+            <br>
             <button class="close" onclick="closeModal()">close</button>
-            <br><br>
+
         </div>
     </div>
 
